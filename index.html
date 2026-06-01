@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yurii Petrov — Тату-майстер, Київ</title>
+    <meta name="description" content="Приватна тату-студія майстра Юрія Петрова. Fine line, Blackwork, Traditional. Запис за попередньою домовленістю.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo">Yurii Petrov</a>
+            <ul class="nav__links">
+                <li><a href="#portfolio">Портфоліо</a></li>
+                <li><a href="#path">Про майстра</a></li>
+                <li><a href="#reviews">Відгуки</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="btn btn--primary nav__cta">Записатися</a>
+            <button class="nav__hamburger" id="hamburger" aria-label="Відкрити меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#portfolio" class="mobile-link">Портфоліо</a></li>
+            <li><a href="#path" class="mobile-link">Про майстра</a></li>
+            <li><a href="#reviews" class="mobile-link">Відгуки</a></li>
+            <li><a href="#faq" class="mobile-link">FAQ</a></li>
+        </ul>
+        <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Записатися в Telegram</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero__bg">
+            <img src="1.png" alt="Yurii Petrov — тату-майстер" loading="eager">
+            <div class="hero__overlay"></div>
+        </div>
+        <div class="hero__content">
+            <div class="hero__status">
+                <span class="hero__status-line"></span>
+                <span class="hero__status-dot"></span>
+                <span class="hero__status-text">Currently Available</span>
+            </div>
+            <h1 class="hero__name">Yurii <em>Petrov</em></h1>
+            <p class="hero__subtitle">Художнє татуювання як найвища форма персонального маніфесту.<br>Тонкі лінії, мікрореалізм та бездоганна естетика чорного кольору.</p>
+            <div class="hero__actions">
+                <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="btn btn--primary btn--lg">Записатися на сеанс</a>
+                <a href="#portfolio" class="btn btn--ghost btn--lg">Дивитись роботи</a>
+            </div>
+            <div class="hero__social">
+                <a href="#" class="hero__social-link">Instagram</a>
+                <span class="hero__social-divider"></span>
+                <a href="#" class="hero__social-link">Telegram</a>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <span class="label">Гортати</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+            <span class="marquee__item">Fine Line</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Blackwork</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Мікрореалізм</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Київ</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">За записом</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Авторський стиль</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Fine Line</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Blackwork</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Мікрореалізм</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Київ</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">За записом</span>
+            <span class="marquee__dot">✦</span>
+            <span class="marquee__item">Авторський стиль</span>
+            <span class="marquee__dot">✦</span>
+        </div>
+    </div>
+
+    <!-- STATS BAR -->
+    <div class="stats-bar">
+        <div class="container">
+            <div class="stats-bar__inner">
+                <div class="stat">
+                    <div class="stat__top"><span class="stat__num" data-target="500">0</span><span class="stat__plus">+</span></div>
+                    <span class="label stat__label">Задоволених клієнтів</span>
+                </div>
+                <div class="stat__sep"></div>
+                <div class="stat">
+                    <div class="stat__top"><span class="stat__num" data-target="10">0</span><span class="stat__plus">+</span></div>
+                    <span class="label stat__label">Років досвіду</span>
+                </div>
+                <div class="stat__sep"></div>
+                <div class="stat">
+                    <div class="stat__top"><span class="stat__num" data-target="4">0</span></div>
+                    <span class="label stat__label">Авторські стилі</span>
+                </div>
+                <div class="stat__sep"></div>
+                <div class="stat">
+                    <div class="stat__top"><span class="stat__num" data-target="2">0</span></div>
+                    <span class="label stat__label">Локації</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PORTFOLIO -->
+    <section class="section portfolio" id="portfolio">
+        <div class="container">
+            <div class="portfolio__header">
+                <div class="portfolio__header-left">
+                    <span class="label section__label">Галерея робіт</span>
+                    <h2 class="section__title">Портфоліо</h2>
+                </div>
+                <div class="portfolio__header-right">
+                    <p class="portfolio__header-desc body-md">Наші роботи — це відображення прагнення до досконалості у кожному штриху, що органічно зливається з природним тілом людини.</p>
+                    <button class="btn btn--ghost tryon-trigger" id="openTryon">
+                        <span class="tryon-trigger__icon">◎</span> Приміряти на себе
+                    </button>
+                </div>
+            </div>
+            <div class="category-grid">
+
+                <div class="cat-card cat-card--featured" data-category="rukava" role="button" tabindex="0">
+                    <div class="cat-card__bg">
+                        <img src="Рукав.jpg" alt="Рукава" loading="lazy">
+                    </div>
+                    <div class="cat-card__overlay"></div>
+                    <div class="cat-card__content">
+                        <span class="label cat-card__count">6 робіт</span>
+                        <h3 class="cat-card__name">Рукава</h3>
+                        <span class="cat-card__arrow">&#8599;</span>
+                    </div>
+                </div>
+
+                <div class="cat-card cat-card--featured" data-category="noga" role="button" tabindex="0">
+                    <div class="cat-card__bg">
+                        <img src="Нога.jpg" alt="Нога" loading="lazy">
+                    </div>
+                    <div class="cat-card__overlay"></div>
+                    <div class="cat-card__content">
+                        <span class="label cat-card__count">6 робіт</span>
+                        <h3 class="cat-card__name">Нога</h3>
+                        <span class="cat-card__arrow">&#8599;</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-category="spyna" role="button" tabindex="0">
+                    <div class="cat-card__bg">
+                        <img src="Спина.jpg" alt="Спина" loading="lazy">
+                    </div>
+                    <div class="cat-card__overlay"></div>
+                    <div class="cat-card__content">
+                        <span class="label cat-card__count">5 робіт</span>
+                        <h3 class="cat-card__name">Спина</h3>
+                        <span class="cat-card__arrow">&#8599;</span>
+                    </div>
+                </div>
+
+                <div class="cat-card" data-category="color" role="button" tabindex="0">
+                    <div class="cat-card__bg">
+                        <img src="кольор.jpg" alt="Кольорові" loading="lazy">
+                    </div>
+                    <div class="cat-card__overlay"></div>
+                    <div class="cat-card__content">
+                        <span class="label cat-card__count">5 робіт</span>
+                        <h3 class="cat-card__name">Кольорові</h3>
+                        <span class="cat-card__arrow">&#8599;</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PATH — Шлях майстра -->
+    <section class="section path" id="path">
+        <div class="container">
+            <span class="label path__eyebrow">The Journey</span>
+            <h2 class="section__title path__title">Шлях майстра</h2>
+            <div class="path__grid">
+                <div class="path__item">
+                    <span class="path__year">2014</span>
+                    <span class="label path__label">Початок</span>
+                    <p class="path__text">Перші кроки в академічному малюнку та вивчення основ графіки. Формування художнього стилю.</p>
+                </div>
+                <div class="path__item">
+                    <span class="path__year">2017</span>
+                    <span class="label path__label">Перша студія</span>
+                    <p class="path__text">Відкриття власного простору в Києві. Початок роботи в техніці Fine Line.</p>
+                </div>
+                <div class="path__item">
+                    <span class="path__year">2020</span>
+                    <span class="label path__label">Міжнародне визнання</span>
+                    <p class="path__text">Гостьові сесії в топових студіях Європи. Розвиток авторського стилю та участь у міжнародних конвенціях.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS — Як це працює -->
+    <section class="section process" id="process">
+        <div class="container">
+            <div class="process__header">
+                <span class="label process__eyebrow">How it works</span>
+                <h2 class="section__title">Як це працює</h2>
+            </div>
+            <div class="process__steps">
+                <div class="process__step">
+                    <span class="process__num">01</span>
+                    <div class="process__rule"></div>
+                    <h3 class="process__name">Запис</h3>
+                    <p class="process__text">Напишіть у Telegram — опишіть ідею, розмір і побажання. Відповімо протягом 24 годин.</p>
+                    <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="process__link">Написати →</a>
+                </div>
+                <div class="process__step">
+                    <span class="process__num">02</span>
+                    <div class="process__rule"></div>
+                    <h3 class="process__name">Консультація</h3>
+                    <p class="process__text">Обговорюємо деталі, формуємо ескіз та узгоджуємо фінальну вартість і дату.</p>
+                </div>
+                <div class="process__step">
+                    <span class="process__num">03</span>
+                    <div class="process__rule"></div>
+                    <h3 class="process__name">Сеанс</h3>
+                    <p class="process__text">Комфортна студія, стерильне обладнання — результат, який залишається на все життя.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTIMATE — Попередня оцінка проекту -->
+    <section class="section estimate" id="estimate">
+        <div class="container">
+            <div class="estimate__layout">
+                <div class="estimate__left">
+                    <span class="label estimate__eyebrow">Estimator</span>
+                    <h2 class="section__title">Попередня<br><em>оцінка проекту</em></h2>
+                    <p class="body-md estimate__desc">Скористайтеся калькулятором для отримання орієнтовної вартості. Точна ціна формується після фіналізації ескізу.</p>
+                </div>
+                <div class="estimate__card">
+                    <div class="estimate__slider-field">
+                        <div class="estimate__slider-header">
+                            <span class="label">Розмір (СМ)</span>
+                            <span class="estimate__slider-val" id="sizeValue">15 см</span>
+                        </div>
+                        <input type="range" class="estimate__range" id="sizeRange" min="3" max="35" value="15" step="1">
+                    </div>
+                    <div class="estimate__result-divider"></div>
+                    <div class="estimate__result-row">
+                        <div class="estimate__result-col">
+                            <span class="label">Орієнтовна вартість</span>
+                            <span class="estimate__price" id="estimatePrice">₴ 6 500+</span>
+                        </div>
+                        <div class="estimate__result-col estimate__result-col--right">
+                            <span class="label">Сеанси</span>
+                            <span class="estimate__sessions" id="estimateSessions">1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT — Творчість крізь призму часу -->
+    <section class="section about" id="about">
+        <div class="about__media">
+            <img src="Автор.jpg" alt="Юрій Петров за роботою" loading="lazy" style="object-position: center top;">
+            <div class="about__badge">
+                <span class="about__badge-num">10+</span>
+                <span class="label">Років досвіду</span>
+            </div>
+        </div>
+        <div class="container about__container">
+            <div class="about__content">
+                <span class="label about__eyebrow">The Artist</span>
+                <h2 class="section__title">Творчість крізь<br><em>призму часу</em></h2>
+                <p class="body-lg">Мене звати Юрій. Моя філософія базується на переконанні, що татуювання — це не декор, а артефакт особистості.</p>
+                <p class="body-md about__text-2">Вихований на класичній академічній школі графіки, я переношу строгість ліній та глибину тіні на живе полотно. Кожен проект — це результат глибокої синергії між ідеєю клієнта та моїм художнім баченням.</p>
+                <div class="about__meta">
+                    <div class="about__meta-col">
+                        <span class="label about__meta-label">Expertise</span>
+                        <p class="about__meta-value">Fine Line, Blackwork,<br>Minimalism</p>
+                    </div>
+                    <div class="about__meta-col">
+                        <span class="label about__meta-label">Location</span>
+                        <p class="about__meta-value">Kyiv / Bila Tserkva</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARE — Догляд після сеансу -->
+    <section class="section care" id="care">
+        <div class="container">
+            <div class="care__header">
+                <span class="label care__eyebrow">Healing Guide</span>
+                <h2 class="section__title">Догляд після сеансу</h2>
+                <div class="care__divider"></div>
+            </div>
+            <div class="care__grid">
+                <div class="care__card">
+                    <span class="label care__day">Дні 1–3</span>
+                    <div class="care__card-line"></div>
+                    <ul class="care__list">
+                        <li>Не знімайте плівку</li>
+                        <li>Уникайте фізичних навантажень</li>
+                        <li>Не вживайте алкоголь</li>
+                    </ul>
+                    <div class="care__progress-wrap">
+                        <div class="care__progress-header">
+                            <span class="label">Progress</span>
+                            <span class="label care__progress-pct">10%</span>
+                        </div>
+                        <div class="care__progress-bar">
+                            <div class="care__progress-fill" style="width:10%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="care__card">
+                    <span class="label care__day">Дні 4–7</span>
+                    <div class="care__card-line"></div>
+                    <ul class="care__list">
+                        <li>Зняття плівки</li>
+                        <li>Обережне миття рідким милом</li>
+                        <li>Нанесення тонкого шару масі</li>
+                    </ul>
+                    <div class="care__progress-wrap">
+                        <div class="care__progress-header">
+                            <span class="label">Progress</span>
+                            <span class="label care__progress-pct">40%</span>
+                        </div>
+                        <div class="care__progress-bar">
+                            <div class="care__progress-fill" style="width:40%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="care__card">
+                    <span class="label care__day">Дні 8–14</span>
+                    <div class="care__card-line"></div>
+                    <ul class="care__list">
+                        <li>Можливе лущення</li>
+                        <li>Не чесати та не здирати</li>
+                        <li>Уникайте прямого сонця</li>
+                    </ul>
+                    <div class="care__progress-wrap">
+                        <div class="care__progress-header">
+                            <span class="label">Progress</span>
+                            <span class="label care__progress-pct">80%</span>
+                        </div>
+                        <div class="care__progress-bar">
+                            <div class="care__progress-fill" style="width:80%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews" id="reviews">
+        <div class="container">
+            <div class="reviews__header">
+                <span class="label reviews__eyebrow">Відгуки клієнтів</span>
+                <h2 class="section__title">Що кажуть люди</h2>
+            </div>
+            <div class="reviews__grid">
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Юрій — справжній майстер. Моя рукава перевершила всі очікування. Процес пройшов дуже комфортно, а результат просто неймовірний.»</p>
+                    <div class="review-card__author">
+                        <span class="review-card__name">Андрій К.</span>
+                        <span class="label review-card__tag">Fine Line · Рукав</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Дуже задоволена роботою! Юрій уважно вислухав побажання і втілив їх ще краще. Вже планую наступний сеанс.»</p>
+                    <div class="review-card__author">
+                        <span class="review-card__name">Ольга М.</span>
+                        <span class="label review-card__tag">Blackwork · Нога</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-card__stars">★★★★★</div>
+                    <p class="review-card__text">«Студія чиста і комфортна. Юрій — справжній професіонал, завжди пояснює кожен крок. Татуювання загоїлось бездоганно.»</p>
+                    <div class="review-card__author">
+                        <span class="review-card__name">Максим В.</span>
+                        <span class="label review-card__tag">Мікрореалізм · Спина</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+        <div class="container">
+            <div class="faq__layout">
+                <div class="faq__left">
+                    <span class="label faq__eyebrow">FAQ</span>
+                    <h2 class="section__title">Часті<br><em>запитання</em></h2>
+                </div>
+                <div class="faq__list">
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">Як записатися на сеанс?<span class="faq__icon">+</span></button>
+                        <div class="faq__a">Напишіть у Telegram-бот або натисніть кнопку «Записатися». Опишіть ідею — ми відповімо протягом 24 годин і обговоримо всі деталі.</div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">Скільки коштує татуювання?<span class="faq__icon">+</span></button>
+                        <div class="faq__a">Вартість залежить від розміру, складності та кількості сеансів. Скористайтеся нашим калькулятором для попередньої оцінки — точна ціна формується після фіналізації ескізу.</div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">Чи боляче робити татуювання?<span class="faq__icon">+</span></button>
+                        <div class="faq__a">Відчуття залежать від місця нанесення та індивідуального больового порогу. Ми використовуємо сучасне обладнання і робимо все для максимального комфорту клієнта.</div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">Скільки часу займає загоєння?<span class="faq__icon">+</span></button>
+                        <div class="faq__a">Поверхневе загоєння — 2–3 тижні, повне — від 2 до 4 місяців. Ми надаємо детальну інструкцію з догляду після кожного сеансу.</div>
+                    </div>
+                    <div class="faq__item">
+                        <button class="faq__q" aria-expanded="false">Де знаходиться студія?<span class="faq__icon">+</span></button>
+                        <div class="faq__a">Студія розташована в Києві та Білій Церкві. Точна адреса та час зустрічі надаються після підтвердження запису.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-final" id="cta">
+        <div class="container">
+            <div class="cta-final__inner">
+                <span class="label cta-final__eyebrow">Consultation</span>
+                <h2 class="cta-final__title">Почніть свою історію</h2>
+                <div class="cta-final__divider"></div>
+                <p class="body-lg cta-final__desc">Кожен сеанс починається з детального обговорення. Опишіть ваш задум, і ми перетворимо його на витвір мистецтва.</p>
+                <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="btn btn--primary btn--lg cta-final__btn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" style="vertical-align:middle;margin-right:8px"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.17 14.367l-2.95-.924c-.64-.204-.654-.64.136-.953l11.57-4.461c.537-.194 1.006.131.836.95z"/></svg>
+                    Записатися через Telegram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <span class="footer__logo">Yurii Petrov</span>
+                    <p class="footer__tagline">Художнє татуювання.<br>Київ / Біла Церква.</p>
+                    <div class="footer__social">
+                        <a href="#" class="footer__social-link">Instagram</a>
+                        <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="footer__social-link">Telegram</a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <span class="label footer__col-title">Навігація</span>
+                    <ul class="footer__nav">
+                        <li><a href="#portfolio">Портфоліо</a></li>
+                        <li><a href="#path">Про майстра</a></li>
+                        <li><a href="#estimate">Оцінка проекту</a></li>
+                        <li><a href="#care">Догляд</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <span class="label footer__col-title">Контакти</span>
+                    <ul class="footer__info">
+                        <li><a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener">@Petrov_Tattoo_bot</a></li>
+                        <li>Київ / Біла Церква</li>
+                        <li>Пн–Сб: 10:00–20:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="label footer__copy">© 2025 Yurii Petrov. Усі права захищено.</p>
+                <div class="footer__links">
+                    <a href="#care">Догляд після тату</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING TELEGRAM BUTTON -->
+    <a href="https://t.me/Petrov_Tattoo_bot" target="_blank" rel="noopener" class="tg-float" id="tgFloat" aria-label="Записатися в Telegram">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12L7.17 14.367l-2.95-.924c-.64-.204-.654-.64.136-.953l11.57-4.461c.537-.194 1.006.131.836.95z"/></svg>
+    </a>
+
+    <!-- TRY-ON MODAL -->
+    <div class="tryon-modal" id="tryonModal" role="dialog" aria-modal="true">
+        <div class="tryon__header">
+            <div>
+                <span class="label tryon__eyebrow">Virtual Try-On</span>
+                <h2 class="tryon__title">Приміряти татуювання</h2>
+            </div>
+            <button class="tryon__close" id="closeTryon" aria-label="Закрити">&#215;</button>
+        </div>
+        <div class="tryon__layout">
+            <div class="tryon__canvas-area">
+                <div class="tryon__photo-wrap" id="tryonPhotoWrap">
+                    <img class="tryon__photo" id="tryonPhoto" src="avatar.jpg" alt="Фото" draggable="false">
+                    <div class="tryon__tattoo" id="tryonTattoo"></div>
+                </div>
+                <label class="tryon__upload-label" for="photoUpload">
+                    ↑ Завантажити своє фото
+                    <input type="file" id="photoUpload" accept="image/*">
+                </label>
+            </div>
+            <div class="tryon__panel">
+                <div class="tryon__section">
+                    <span class="label tryon__section-label">Оберіть дизайн</span>
+                    <div class="tryon__designs" id="tryonDesigns"></div>
+                </div>
+                <div class="tryon__section">
+                    <div class="tryon__slider-row">
+                        <div class="tryon__slider-head">
+                            <span class="label">Розмір</span>
+                            <span class="tryon__slider-val" id="tryonSizeVal">150</span>
+                        </div>
+                        <input type="range" class="estimate__range" id="tatSize" min="40" max="420" value="150">
+                    </div>
+                    <div class="tryon__slider-row">
+                        <div class="tryon__slider-head">
+                            <span class="label">Прозорість</span>
+                            <span class="tryon__slider-val" id="tryonOpacVal">85%</span>
+                        </div>
+                        <input type="range" class="estimate__range" id="tatOpacity" min="15" max="100" value="85">
+                    </div>
+                </div>
+                <p class="tryon__hint">Перетягніть дизайн на потрібну ділянку тіла. Використовуйте слайдери для підбору розміру.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY MODAL -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="gallery-modal__inner">
+            <div class="gallery-modal__header">
+                <div>
+                    <span class="label" id="galleryLabel">Категорія</span>
+                    <h2 class="gallery-modal__title" id="galleryTitle"></h2>
+                </div>
+                <button class="gallery-modal__close" id="closeGallery" aria-label="Закрити">&#215;</button>
+            </div>
+            <div class="gallery-modal__grid" id="galleryGrid"></div>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox__close" id="closeLightbox" aria-label="Закрити">&#215;</button>
+        <button class="lightbox__prev" id="lightboxPrev" aria-label="Попереднє">&#8249;</button>
+        <button class="lightbox__next" id="lightboxNext" aria-label="Наступне">&#8250;</button>
+        <img class="lightbox__img" id="lightboxImg" src="" alt="">
+        <div class="lightbox__counter" id="lightboxCounter"></div>
+    </div>
+
+    <!-- BOOKING MODAL -->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal">
+            <button class="modal__close" id="closeModal" aria-label="Закрити">&#215;</button>
+            <div class="modal__content">
+                <span class="label">Запит на консультацію</span>
+                <h2 id="modalTitle">Почніть<br><em>свій шлях</em></h2>
+                <p class="modal__desc">Заповніть форму — ми зв'яжемося впродовж 48 годин, щоб обговорити ідею та зручний час.</p>
+                <form class="booking-form" id="bookingForm" novalidate>
+                    <div class="form-group">
+                        <label class="label form-label" for="bName">Повне ім'я</label>
+                        <input type="text" id="bName" name="name" class="form-input" required placeholder="Ваше ім'я">
+                    </div>
+                    <div class="form-group">
+                        <label class="label form-label" for="bEmail">Електронна пошта</label>
+                        <input type="email" id="bEmail" name="email" class="form-input" required placeholder="your@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="label form-label" for="bStyle">Стиль татуювання</label>
+                        <select id="bStyle" name="style" class="form-input form-select">
+                            <option value="">Оберіть стиль</option>
+                            <option value="fineline">Файн-лайн</option>
+                            <option value="blackwork">Blackwork</option>
+                            <option value="pencil">Олівцевий</option>
+                            <option value="color">Кольоровий</option>
+                            <option value="ink">Тушшю</option>
+                            <option value="other">Інше / Не знаю</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="label form-label" for="bPlacement">Місце нанесення</label>
+                        <input type="text" id="bPlacement" name="placement" class="form-input" placeholder="напр. Передпліччя, спина, ребра…">
+                    </div>
+                    <div class="form-group">
+                        <label class="label form-label" for="bConcept">Ваша ідея</label>
+                        <textarea id="bConcept" name="concept" class="form-input form-textarea" placeholder="Опишіть свою ідею якомога детальніше. Референс-зображення надішліть після першого контакту." rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--lg btn--full">Надіслати запит</button>
+                </form>
+                <div class="booking-success" id="bookingSuccess" aria-live="polite">
+                    <div class="booking-success__icon">&#10003;</div>
+                    <h3>Запит отримано</h3>
+                    <p>Ми розглянемо вашу ідею та зв'яжемося впродовж 48 годин.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
